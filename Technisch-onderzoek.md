@@ -1,5 +1,5 @@
 ## Concept
-Katten matching app, gematcht worden gebaseerd op foto’s van je kat.
+Katten matching app, gematcht worden gebaseerd op foto’s van je kat. Je ziet niet de persoon waarmee je matcht, alleen de kat of katten die ze hebben.
 
 ## Job stories
 Wanneer ik de app gebruik wil ik andere mensen met katten vinden zodat we het samen gezellig kunnen hebben.
