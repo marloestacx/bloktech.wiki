@@ -13,15 +13,15 @@ Wanneer ik iemand leuk vind wil ik dat kunnen aangeven zodat ze weten dat ik int
 Wanneer ik de app gebruik wil ik dat ik mijn profiel kan aanpassen zodat andere weten wie ik ben
 
 ## Requirements
-Chat 
-Filter 
-Profiel 
-Matchen
-Voorkeur 
-Like
+* Chat 
+* Filter 
+* Profiel 
+* Matchen
+* Voorkeur 
+* Like
 
 ## Target audience
-mensen met katten
+Mensen met katten
 
 ## Schets
 ![B04710B6-23D0-4885-93D0-F23A3D29CC53](https://user-images.githubusercontent.com/24413936/107119596-00504180-6889-11eb-926d-464530833551.jpg)
