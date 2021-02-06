@@ -24,4 +24,4 @@ Like
 mensen met katten
 
 ## Schets
-![Uploading B04710B6-23D0-4885-93D0-F23A3D29CC53.jpg…]()
+https://user-images.githubusercontent.com/24413936/107119596-00504180-6889-11eb-926d-464530833551.jpg
