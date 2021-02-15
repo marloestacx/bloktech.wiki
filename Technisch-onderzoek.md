@@ -23,5 +23,3 @@ Wanneer ik de app gebruik wil ik dat ik mijn profiel kan aanpassen zodat andere 
 ## Target audience
 Mensen met katten
 
-## Schets
-![B04710B6-23D0-4885-93D0-F23A3D29CC53](https://user-images.githubusercontent.com/24413936/107119596-00504180-6889-11eb-926d-464530833551.jpg)
