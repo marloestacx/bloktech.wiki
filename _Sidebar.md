@@ -2,8 +2,8 @@
 * [Ideas & Concept](https://github.com/marloestacx/bloktech/wiki/concept)
 * [Job Stories](https://github.com/marloestacx/bloktech/wiki/story)
 * [Requirements](https://github.com/marloestacx/bloktech/wiki/requirements)
-* [Interface](https://github.com/marloestacx/bloktech/wiki/interface)
-* [Design & Styling](https://github.com/marloestacx/bloktech/wiki/design)
+* [Interface]
+* [Design & Styling]
 
 ## Configuration
 * [Version Control](https://github.com/marloestacx/bloktech/wiki/git)
