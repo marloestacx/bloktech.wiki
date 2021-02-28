@@ -1,1 +1,2 @@
 # Text Editor
+Als text editor gebruik ik Visual Studio Code. Deze editor heb ik al bij verschillende projecten gebruikt en is altijd erg fijn om mee te werken. Doordat er ook een terminal in zit kan je meteen je project erin opstarten. 
