@@ -24,6 +24,8 @@
 ## Front-end
 * [Progressive Enhancement](https://github.com/marloestacx/bloktech/wiki/Progressive-Enhancement)
 * [Codeplan](https://github.com/marloestacx/bloktech/wiki/Codeplan)
+* [Scope](https://github.com/marloestacx/bloktech/wiki/scope)
+* [Context](https://github.com/marloestacx/bloktech/wiki/context)
 
 ## Meta 
 * [Feedback](https://github.com/marloestacx/bloktech/wiki/feedback)
