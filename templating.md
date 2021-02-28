@@ -1,1 +1,2 @@
 # Templating
+Voor dit project heb ik onderzoek gedaan naar verschillende templating engines. Uiteindelijk heb ik gekozen voor Handlebars omdat deze makkelijk te gebruiken is en je niet zoals bij bijvoorbeeld Pug nog een nieuwe taal moet gaan leren maar gewoon je code tussen {{}} in je html kan zetten.
