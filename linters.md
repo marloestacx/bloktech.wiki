@@ -1,3 +1,3 @@
 # Linters
 
-De linter die ik gebruik is jshint, deze gebruik ik al een aantal jaar en vind deze erg fijn werken. Doordat ik deze al voor meerdere projecten gebruik kan ik hier makkelijk mee overweg.
+Ik heb onderzoek gedaan naar JSHhint en ESlint. JSHint gebruik ik al een tijdje en vond ik altijd erg prettig om mee te werken. 
