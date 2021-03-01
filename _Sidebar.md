@@ -26,6 +26,7 @@
 * [Codeplan](https://github.com/marloestacx/bloktech/wiki/Codeplan)
 * [Scope](https://github.com/marloestacx/bloktech/wiki/scope)
 * [Context](https://github.com/marloestacx/bloktech/wiki/context)
+* [First Progress Session](https://github.com/marloestacx/bloktech/wiki/First-Progress-Session)
 
 ## Meta 
 * [Feedback](https://github.com/marloestacx/bloktech/wiki/feedback)
