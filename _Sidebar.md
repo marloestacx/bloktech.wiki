@@ -6,20 +6,20 @@
 * [Design & Styling](https://github.com/marloestacx/bloktech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/marloestacx/bloktech/wiki/git)
+* Version Control
 * [Text Editor](https://github.com/marloestacx/bloktech/wiki/editor)
-* [Command Line](https://github.com/marloestacx/bloktech/wiki/cli)
-* [Coding standards](https://github.com/marloestacx/bloktech/wiki/standards)
+* Command Line
+* Coding standards
 * [Linters](https://github.com/marloestacx/bloktech/wiki/linters)
-* [Deployment](https://github.com/marloestacx/bloktech/wiki/deployment)
+* Deployment
 
 ## Server-side
 * [Templating engine](https://github.com/marloestacx/bloktech/wiki/templating)
-* [Database structure](https://github.com/marloestacx/bloktech/wiki/database)
+* Database structure
 
 ## Client-side
-* [JavaScript concepts](https://github.com/marloestacx/bloktech/wiki/javascript)
-* [Component](https://github.com/marloestacx/bloktech/wiki/component)
+* JavaScript concepts
+* Component
 
 ## Front-end
 * [Progressive Enhancement](https://github.com/marloestacx/bloktech/wiki/Progressive-Enhancement)
@@ -29,6 +29,6 @@
 * [First Progress Session](https://github.com/marloestacx/bloktech/wiki/First-Progress-Session)
 
 ## Meta 
-* [Feedback](https://github.com/marloestacx/bloktech/wiki/feedback)
-* [Progress](https://github.com/marloestacx/bloktech/wiki/progress)
-* [Resources](https://github.com/marloestacx/bloktech/wiki/resources)
+* Feedback
+* Progress
+* Resources
