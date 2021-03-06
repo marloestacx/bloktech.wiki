@@ -1,25 +1,24 @@
 ## Concept
-* [Ideas & Concept](https://github.com/marloestacx/bloktech/wiki/concept)
+* [Concept](https://github.com/marloestacx/bloktech/wiki/concept)
 * [Job Stories](https://github.com/marloestacx/bloktech/wiki/story)
 * [Requirements](https://github.com/marloestacx/bloktech/wiki/requirements)
-* [Interface](https://github.com/marloestacx/bloktech/wiki/interface)
-* [Design & Styling](https://github.com/marloestacx/bloktech/wiki/design)
+* [Design](https://github.com/marloestacx/bloktech/wiki/design)
 
 ## Configuration
-* Version Control
+* [Version Control](ttps://github.com/marloestacx/bloktech/wiki/git)
 * [Text Editor](https://github.com/marloestacx/bloktech/wiki/editor)
-* Command Line
-* Coding standards
+* [Command Line](https://github.com/marloestacx/bloktech/wiki/cli)
+<!-- * Coding standards -->
 * [Linters](https://github.com/marloestacx/bloktech/wiki/linters)
 * Deployment
 
 ## Server-side
 * [Templating engine](https://github.com/marloestacx/bloktech/wiki/templating)
-* Database structure
+* [Database structure](https://github.com/marloestacx/bloktech/wiki/database)
 
-## Client-side
+<!-- ## Client-side
 * JavaScript concepts
-* Component
+* Component -->
 
 ## Front-end
 * [Progressive Enhancement](https://github.com/marloestacx/bloktech/wiki/Progressive-Enhancement)
@@ -28,7 +27,7 @@
 * [Context](https://github.com/marloestacx/bloktech/wiki/context)
 * [First Progress Session](https://github.com/marloestacx/bloktech/wiki/First-Progress-Session)
 
-## Meta 
+<!-- ## Meta 
 * Feedback
 * Progress
-* Resources
+* Resources -->
