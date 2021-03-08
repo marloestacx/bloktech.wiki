@@ -5,7 +5,7 @@
 * [Design](https://github.com/marloestacx/bloktech/wiki/design)
 
 ## Configuration
-* [Version Control](ttps://github.com/marloestacx/bloktech/wiki/git)
+* [Version Control](https://github.com/marloestacx/bloktech/wiki/git)
 * [Text Editor](https://github.com/marloestacx/bloktech/wiki/editor)
 * [Command Line](https://github.com/marloestacx/bloktech/wiki/cli)
 * [Formatter](https://github.com/marloestacx/bloktech/wiki/formatter)
