@@ -8,9 +8,10 @@
 * [Version Control](ttps://github.com/marloestacx/bloktech/wiki/git)
 * [Text Editor](https://github.com/marloestacx/bloktech/wiki/editor)
 * [Command Line](https://github.com/marloestacx/bloktech/wiki/cli)
+* [Formatter](https://github.com/marloestacx/bloktech/wiki/formatter)
 * [Linters](https://github.com/marloestacx/bloktech/wiki/linters)
 * [Deployment](https://github.com/marloestacx/bloktech/wiki/deployment)
-<!-- * Coding standards -->
+* [Coding standards](https://github.com/marloestacx/bloktech/wiki/codingstandards)
 
 ## Server-side
 * [Templating engine](https://github.com/marloestacx/bloktech/wiki/templating)
