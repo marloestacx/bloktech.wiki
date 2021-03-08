@@ -8,9 +8,9 @@
 * [Version Control](ttps://github.com/marloestacx/bloktech/wiki/git)
 * [Text Editor](https://github.com/marloestacx/bloktech/wiki/editor)
 * [Command Line](https://github.com/marloestacx/bloktech/wiki/cli)
-<!-- * Coding standards -->
 * [Linters](https://github.com/marloestacx/bloktech/wiki/linters)
-* Deployment
+* [Deployment](https://github.com/marloestacx/bloktech/wiki/deployment)
+<!-- * Coding standards -->
 
 ## Server-side
 * [Templating engine](https://github.com/marloestacx/bloktech/wiki/templating)
@@ -26,6 +26,8 @@
 * [Scope](https://github.com/marloestacx/bloktech/wiki/scope)
 * [Context](https://github.com/marloestacx/bloktech/wiki/context)
 * [First Progress Session](https://github.com/marloestacx/bloktech/wiki/First-Progress-Session)
+* [Hoisting](https://github.com/marloestacx/bloktech/wiki/hoisting)
+* [Closures](https://github.com/marloestacx/bloktech/wiki/closures)
 
 <!-- ## Meta 
 * Feedback
