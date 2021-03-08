@@ -11,5 +11,5 @@ Wanneer ik iemand leuk vind wil ik dat kunnen aangeven zodat ze weten dat ik int
 
 Wanneer ik de app gebruik wil ik dat ik mijn profiel kan aanpassen zodat andere weten wie ik ben
 
-De jobstory die ik heb uitgekozen is: 
+##Gekozen job story
 Wanneer ik naar iemand opzoek ben wil ik mijn voorkeur kunnen invullen zodat ik een passend iemand vind
