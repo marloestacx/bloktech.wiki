@@ -10,7 +10,7 @@ Als coding standards gebruik ik:
 
 * Comments boven het stukje code met wat er gebeurt
 
-<img src="images/database.png" alt="Code voorbeeld">
+<img src="images/code.png" alt="Code voorbeeld">
 
 
 
